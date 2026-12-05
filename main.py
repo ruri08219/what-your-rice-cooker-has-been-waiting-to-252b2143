@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "Every Sunday you scrape my burnt bottom, sigh, and swear you'll learn "
-    "\u2014 six years of promises, and I have still never met the rice."
+    "\u2014 six years of Sundays, and I have still never met the rice."
 )
 
 OUTPUT_DIR = "/output"
